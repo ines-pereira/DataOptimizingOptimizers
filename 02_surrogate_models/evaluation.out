@@ -1,79 +1,70 @@
 --------------------- FFNN ---------------------
-Data Split:
- train: 0.7, val: 0.2, test: 0.1 
-
 Normalization: 
-  Features: [:bar_radius, :n_vertical, :max_pyramid_height] μs: Float32[0.055104166, 8.026191, 1.1293452] σs: Float32[0.012994404, 2.5782394, 0.37796143]
-  Outputs: [:displacement, :cost] μs: Float32[0.08139263, 5670.821] σs: Float32[0.084169015, 4434.1045]
+  Features: [:bar_radius, :n_vertical, :max_pyramid_height] μs: Float32[0.054753087, 7.9850554, 1.1286875] σs: Float32[0.012975825, 2.5692813, 0.37066606]
+  Outputs: [:displacement, :cost] μs: Float32[0.082900055, 5601.1826] σs: Float32[0.08471155, 4411.8013]
 
 Evaluating FFNN with 2 ouputs:
-Test MSE: 39993.145
-Test RMSE: 199.98286
-Test MAE: 98.563515
-Test R²: 0.9974
+Test MSE: 181319.56
+Test RMSE: 425.81635
+Test MAE: 184.91312
+Test R²: 0.9902492
 
 Evaluation metrics per output:
-Output 1:
-- MSE : 6.42297e-5
-- RMSE: 0.008014344
-- MAE : 0.005996386
-- R²  : 0.9882297
+Output 1 | Displacement:
+- MSE : 0.00014373293
+- RMSE: 0.011988867
+- MAE : 0.0076642325
+- R²  : 0.9780492
 
-Output 2:
-- MSE : 79986.29
-- RMSE: 282.81848
-- MAE : 197.12108
-- R²  : 0.9951236
+Output 2 | Cost:
+- MSE : 362639.1
+- RMSE: 602.19525
+- MAE : 369.81854
+- R²  : 0.9822975
 
 Evaluating FFNN per ouput:
 Displacement Model:
-Test MSE: 5.4178974e-5
-Test RMSE: 0.0073606367
-Test MAE: 0.004632807
-Test R²: 0.99007154
+Test MSE: 0.00057060114
+Test RMSE: 0.02388726
+Test MAE: 0.013375987
+Test R²: 0.9128582
 
 Cost Model:
-Test MSE: 130106.1
-Test RMSE: 360.70224
-Test MAE: 225.00621
-Test R²: 0.9920681
+Test MSE: 192018.4
+Test RMSE: 438.19904
+Test MAE: 233.39307
+Test R²: 0.99062645
 
 
 --------------------- RBF ---------------------
-Data Split:
- train: 0.7, val: 0.2, test: 0.1 
-
 Normalization: 
-  Features: [:bar_radius, :n_vertical, :max_pyramid_height] μs: Float32[0.0549375, 8.0222225, 1.1283102] σs: Float32[0.0129490495, 2.585359, 0.37614197]
-  Outputs: [:displacement, :cost] μs: Float32[0.08201557, 5693.766] σs: Float32[0.08415255, 4441.3843]
+  Features: [:bar_radius, :n_vertical, :max_pyramid_height] μs: Float32[0.05494947, 7.973724, 1.1328954] σs: Float32[0.01296423, 2.5776744, 0.37171447]
+  Outputs: [:displacement, :cost] μs: Float32[0.08209182, 5623.401] σs: Float32[0.08371032, 4386.255]
 
 Evaluating RBF:
 Displacement Model:
-Test MSE: 1.0552343389400666e-5
-Test RMSE: 0.0032484370687148405
-Test MAE: 0.0024421875008753505
-Test R²: 0.9980662507349172
+Test MSE: 3.9239249724633985e-5
+Test RMSE: 0.006264124018937842
+Test MAE: 0.001958449186174934
+Test R²: 0.9940074091810286
 
 Cost Model:
-Test MSE: 4423.075090045776
-Test RMSE: 66.50620339521552
-Test MAE: 49.63421104539802
-Test R²: 0.9997303477511336
+Test MSE: 11556.409775040058
+Test RMSE: 107.50074313715258
+Test MAE: 38.825475081644704
+Test R²: 0.999435864386619
 
 
 --------------------- GBT ---------------------
-Data Split:
- train: 0.7, val: 0.2, test: 0.1 
-
 Evaluating GBT:
 Displacement Model:
-Test MSE: 4.189283699947447e-6
-Test RMSE: 0.0020467739738299017
-Test MAE: 0.001158412585356368
-Test R²: 0.9992323009234012
+Test MSE: 5.656051904435088e-6
+Test RMSE: 0.0023782455517534534
+Test MAE: 0.001202898949254809
+Test R²: 0.9991362117025172
 
 Cost Model:
-Test MSE: 62850.191625272746
-Test RMSE: 250.69940491607224
-Test MAE: 155.67543917641765
-Test R²: 0.9961683455133782
+Test MSE: 91432.00611272996
+Test RMSE: 302.377257929114
+Test MAE: 166.35563616363868
+Test R²: 0.9955366716951776
